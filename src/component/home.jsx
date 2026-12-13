@@ -71,22 +71,28 @@ function Home() {
                     <div className="about-card">
 
                         <p>
-                            My name is <strong>Oraza Chianen Louis</strong>, a graduate of <strong>Microbiology </strong>
-                            from <strong>Benue State University, Makurdi, Benue State, Nigeria</strong>.
-                            I am a passionate technology enthusiast, <strong>Front-End Developer</strong>, and aspiring Python developer with
-                            a strong interest in building responsive, user-friendly, and visually appealing websites.
-                            My professional journey includes serving as a classroom teacher in <strong>Government Secondary School Kekura, Nasarawa State</strong>, where
-                            I developed valuable communication, leadership, and problem-solving skills.
-                            I also worked with the Global Partnership for Education under Save the Children International, gaining
-                            experience in a professional and educational environment.
+                            My name is <span>Oraza Chianen Louis</span>, a graduate of <span>Microbiology
+                            from Benue State University, Makurdi, Benue State, Nigeria</span>. I
+                            am a passionate technology enthusiast, <span>Front-End Developer</span>,
+                            and aspiring Python Developer with a strong interest in creating
+                            responsive, user-friendly, and visually appealing web applications.
 
-                            Currently, I am further developing my technical skills at <strong>Bluevase, Makurdi, Benue State</strong>,
-                            where I have learnt HTML, CSS, JavaScript, and React, while also learning Python programming to expand my knowledge of software development and
-                            explore new opportunities in technology.
+                            My professional journey includes working as a classroom teacher at
+                            <span>Government Secondary School, Kekura, Nasarawa State</span>, where I
+                            developed valuable communication, leadership, teamwork, and problem-solving
+                            skills. I also gained professional and educational experience through my
+                            involvement with the <span>Global Partnership for Education (GPE) under Save
+                            the Children International.</span>
 
-                            I am committed to continuous learning, professional growth, and using technology to solve
-                            real-world problems. My goal is to create impactful digital solutions, collaborate with innovative
-                            teams, and grow into a well-rounded software developer.
+                            Currently, I am further developing my technical expertise at <span>Bluevase, Makurdi,
+                            Benue State,</span> where I have acquired practical knowledge of <span>HTML, CSS, JavaScript, React, 
+                            GitHUB, Git, MongoDB</span>. I am also learning <span>Python programming</span> to broaden my software development
+                            skills and explore opportunities in different areas of technology.
+
+                            I am committed to continuous learning, professional development, and leveraging technology
+                            to solve real-world problems. My goal is to build impactful digital solutions, collaborate with
+                            innovative teams, and grow into a well-rounded software developer capable of contributing meaningfully
+                            to the technology industry.
                         </p>
 
                         <div className="location-tag">
