@@ -178,6 +178,25 @@ function Home() {
 
             </div>
 
+            <div className="project-card">
+
+                <h3>Kwande Local Government Area</h3>
+
+                <p>
+                    A website project showcasing Kwande Local Government Area.
+                    View the project on Vercel.
+                </p>
+
+                <a
+                    href="https://kwande-local-gov-area.vercel.app"
+                    className="project-link"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    View Project
+                </a>
+
+            </div>
+
         </div>
 
     </section>
